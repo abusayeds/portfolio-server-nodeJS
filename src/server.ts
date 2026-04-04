@@ -14,6 +14,7 @@ initSocketIO(server);
 async function main() {
   try {
     // Connect to MongoDB
+         console.log("Connecting to MongoDB..." , DATABASE_URL);
     await mongoose.connect(DATABASE_URL as string);
     console.log("mongodb connected successfully");
 
